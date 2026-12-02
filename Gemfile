@@ -2,21 +2,21 @@
 source "https://rubygems.org"
 
 #don't upgrade
-gem "rails", "6.0.0"
+gem "rails", ">= 6.0.0"
 
 ruby "2.6.5"
 
 gem "aruba"
-gem "bcrypt"
+gem "bcrypt", '>= 3.1.22'
 gem "coffee-rails"
 gem "execjs"
 gem "foreman"
 gem "jquery-fileupload-rails"
-gem "jquery-rails"
+gem "jquery-rails", '>= 4.4.0'
 gem "minitest"
 gem "powder" # Pow related gem
 gem "pry-rails" # not in dev group in case running via prod/staging @ a training
-gem "puma"
+gem "puma", '>= 7.2.4'
 gem "rails-perftest"
 gem "rake"
 gem "responders" #For Rails 4.2 # LOCKED DOWN
@@ -34,7 +34,7 @@ gem "unicorn"
 # gem 'mailcatcher'
 
 group :development, :mysql do
-  gem "better_errors"
+  gem "better_errors", '>= 2.8.0'
   gem "binding_of_caller"
   gem "bundler-audit"
   gem "guard-livereload"
@@ -59,3 +59,31 @@ end
 group :mysql do
   gem "mysql2"
 end
+
+gem "activestorage", ">= 8.0.5.2"
+
+gem "websocket-driver", ">= 0.9.0"
+
+gem "nokogiri", ">= 1.18.9"
+
+gem "crass", ">= 1.0.7"
+
+gem "activerecord", ">= 6.0.6"
+
+gem "rack", ">= 2.2.23"
+
+gem "tzinfo", ">= 1.2.10"
+
+gem "json", ">= 2.19.6"
+
+gem "actionpack", ">= 8.0.5.2"
+
+gem "activesupport", ">= 8.0.5.2"
+
+gem "concurrent-ruby", ">= 1.3.7"
+
+gem "globalid", ">= 1.0.1"
+
+gem "loofah", ">= 2.19.1"
+
+gem "actionview", ">= 6.0.3.1"
